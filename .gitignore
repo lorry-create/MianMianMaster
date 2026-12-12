@@ -1,0 +1,28 @@
+# Dependencies & build
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local data
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite3
+backend/uploads/
+backend/data/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.zip
